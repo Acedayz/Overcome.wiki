@@ -1,4 +1,4 @@
-<div id="privacy_content"><h2>Privacy Policy</h2> <p> Jonathan Westberg built the Fett Najsa Ölspel app as an Ad Supported app. This SERVICE is provided by
+<div id="privacy_content"><h2>Privacy Policy</h2> <p> Jonathan Westberg built the Fett Najsa Ölspel app as an Ad Supported app. This service is provided by
                     Jonathan Westberg at no cost and is intended for use as is.
                   </p> <p>This page is used to inform visitors regarding my policies with the collection, use, and disclosure
                     of Personal Information if anyone decided to use my Service.
